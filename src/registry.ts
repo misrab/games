@@ -32,6 +32,15 @@ export const registry: GameMeta[] = [
     load: () => import('./games/void-run/index'),
   },
   {
+    id: 'inflation',
+    titleKey: 'infl.title',
+    instructionsKey: 'infl.instructions',
+    controlsKey: 'infl.controls',
+    tags: ['money'],
+    pace: 'turn',
+    load: () => import('./games/inflation/index'),
+  },
+  {
     id: 'bias',
     titleKey: 'cog.title',
     instructionsKey: 'cog.instructions',

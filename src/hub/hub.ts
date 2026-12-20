@@ -23,6 +23,16 @@ const marks: Record<string, string> = {
       <path d="M8 30 L24 18 L16 20 L14 26 Z" fill="#e7ecf1"/>
       <circle cx="11" cy="28" r="2.2" fill="var(--accent)"/>
     </svg>`,
+  inflation: `
+    <svg viewBox="0 0 44 44">
+      <rect width="44" height="44" fill="#161b22"/>
+      <rect x="7" y="8" width="8" height="28" fill="#5fa77a"/>
+      <rect x="7" y="8" width="8" height="5" fill="#e5566b"/>
+      <rect x="18" y="8" width="8" height="28" fill="#5fa77a"/>
+      <rect x="18" y="8" width="8" height="12" fill="#e5566b"/>
+      <rect x="29" y="8" width="8" height="28" fill="#5fa77a"/>
+      <rect x="29" y="8" width="8" height="19" fill="#e5566b"/>
+    </svg>`,
   bias: `
     <svg viewBox="0 0 44 44">
       <rect width="44" height="44" fill="#2a1f3d"/>

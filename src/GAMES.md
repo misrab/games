@@ -24,3 +24,7 @@ Race the other chicken to the corn. The yard turns; directions stay tied to the 
 ## Void Run
 
 Fly with WASD, arrows, or a drag. The pointer aims. Hold Space or the press to fire. A click does not move the ship. `best` is the score for that run.
+
+## Inflation
+
+A small chart toy: drag inflation and years, and each bar shows the share of buying power lost, `1 − 1/(1+r)^n`. There is no score. It keeps its own dark card in both themes.
